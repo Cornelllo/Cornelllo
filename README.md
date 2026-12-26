@@ -1,6 +1,8 @@
 # Hi, I'm Paul 👋
 
-Developer from the Philippines 🇵🇭. I build things you can watch move: live maps, visual simulations and games.
+**Senior Backend Developer | IT Specialist** from the Philippines 🇵🇭
+
+Outside of work, I build things you can watch move: live maps, visual simulations and games.
 
 🛰️ **See it live:** [cornello.dev](https://cornello.dev), a real-time tracker for the International Space Station
 
@@ -17,6 +19,10 @@ Developer from the Philippines 🇵🇭. I build things you can watch move: live
 **[OpenSRO](https://github.com/opensro-dev/opensro)**: Silkroad Online rebuilt for the browser
 
 - ✅ Fixed a crash that stopped the full game build on new setups ([#6882](https://github.com/opensro-dev/opensro/pull/6882), merged)
+
+## What's next
+
+Building something new for [cornello.dev](https://cornello.dev).
 
 ## Tools I use
 
