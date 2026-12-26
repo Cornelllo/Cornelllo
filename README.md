@@ -28,6 +28,7 @@ I've worked on enterprise backends since 2019, mainly with Java, Spring Boot and
 | Project | What it is | Built with |
 | --- | --- | --- |
 | 🛰️ [ISS Tracker](https://cornello.dev) | The station's position, speed, altitude and recent path on a live map, updated every 2 seconds. My earlier version: [where-iz-iss](https://github.com/Cornelllo/where-iz-iss). | JavaScript |
+| 🤖 [Trivia bot on X](https://x.com/cornellooo) | Posts a trivia question every 3 hours, then replies with the answer 3 hours later. Runs on a schedule, retries failed posts and has automated tests. | JavaScript, Cloudflare Workers, Workers KV, X API |
 | 🔦 [Ray marching visual](https://github.com/Cornelllo/ray-marching-visual) | A 2D study that shows how ray marching works | JavaScript, p5.js |
 | 🌱 [Processing projects](https://github.com/Cornelllo/Processing-Projects) | Simulations of motion in nature, inspired by *The Nature of Code* | Processing (Java) |
 
