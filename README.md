@@ -51,6 +51,7 @@ Built with TypeScript, Vite and Leaflet, with unit and browser tests, and hosted
 **[OpenSRO](https://github.com/opensro-dev/opensro)**: Silkroad Online rebuilt for the browser
 
 - ✅ Fixed a crash that stopped the full game build on new setups ([#6882](https://github.com/opensro-dev/opensro/pull/6882), merged)
+- ✅ Wrote the guide to building and running the game on Linux, covering Arch, Ubuntu and Fedora ([#6891](https://github.com/opensro-dev/opensro/pull/6891), merged)
 
 ## What's next
 
