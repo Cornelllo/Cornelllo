@@ -2,11 +2,28 @@
 
 **Senior Backend Developer | IT Specialist** from the Philippines 🇵🇭
 
-Outside of work, I build things you can watch move: live maps, visual simulations and games.
+I've worked on enterprise backends since 2019, mainly with Java, Spring Boot and microservices. Outside of work, I build things you can watch move: live maps, visual simulations and games.
 
 🛰️ **See it live:** [cornello.dev](https://cornello.dev), a real-time tracker for the International Space Station
 
-## Highlights
+## What I've done
+
+- **Backend:** led development of core features for a Spring Boot microservices project, and designed its APIs and services
+- **Deployment:** shipped microservices to Azure Kubernetes Service with Docker and YAML, and handled production issues on Linux
+- **Teamwork:** reviewed code, mentored junior developers and helped plan sprints
+
+## Skills
+
+| Area | What I use |
+| --- | --- |
+| **Backend** | Java, Spring Boot, microservices, REST APIs, Node.js, Maven |
+| **Databases** | Microsoft SQL Server (T-SQL), Oracle (PL/SQL) |
+| **Cloud & DevOps** | Azure, Kubernetes (AKS), Docker, Linux, Bash |
+| **Security & quality** | Okta, Veracode, SonarQube |
+| **Frontend** | JavaScript, React, HTML, CSS |
+| **Workflow** | Git, Bitbucket, Jira, ServiceNow |
+
+## Personal projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
@@ -23,7 +40,3 @@ Outside of work, I build things you can watch move: live maps, visual simulation
 ## What's next
 
 Building something new for [cornello.dev](https://cornello.dev).
-
-## Tools I use
-
-JavaScript · HTML & CSS · p5.js · Processing (Java) · Git · Linux
