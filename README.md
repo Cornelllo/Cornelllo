@@ -8,7 +8,7 @@ Developer from the Philippines 🇵🇭. I build things you can watch move: live
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| 🛰️ [ISS Tracker](https://cornello.dev) | The station's position, speed, altitude and recent path on a live map, updated every 2 seconds. It grew out of my first version, [where-iz-iss](https://github.com/Cornelllo/where-iz-iss). | JavaScript |
+| 🛰️ [ISS Tracker](https://cornello.dev) | The station's position, speed, altitude and recent path on a live map, updated every 2 seconds. My earlier version: [where-iz-iss](https://github.com/Cornelllo/where-iz-iss). | JavaScript |
 | 🔦 [Ray marching visual](https://github.com/Cornelllo/ray-marching-visual) | A 2D study that shows how ray marching works | JavaScript, p5.js |
 | 🌱 [Processing projects](https://github.com/Cornelllo/Processing-Projects) | Simulations of motion in nature, inspired by *The Nature of Code* | Processing (Java) |
 
