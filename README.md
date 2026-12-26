@@ -8,9 +8,9 @@ I've worked on enterprise backends since 2019, mainly with Java, Spring Boot and
 
 ## What I've done
 
-- **Backend:** led development of core features for a Spring Boot microservices project, and designed its APIs and services
+- **Backend:** built core features, APIs and services for a Spring Boot microservices project, writing much of its production code
 - **Deployment:** shipped microservices to Azure Kubernetes Service with Docker and YAML, and handled production issues on Linux
-- **Teamwork:** reviewed code, mentored junior developers and helped plan sprints
+- **Technical guidance:** assessed task complexity, assigned work to junior developers, and guided them through the codebase and code reviews
 
 ## Skills
 
@@ -19,7 +19,7 @@ I've worked on enterprise backends since 2019, mainly with Java, Spring Boot and
 | **Backend** | Java, Spring Boot, microservices, REST APIs, Node.js, Maven |
 | **Databases** | Microsoft SQL Server (T-SQL), Oracle (PL/SQL) |
 | **Cloud & DevOps** | Azure, Kubernetes (AKS), Docker, Linux, Bash |
-| **Security & quality** | Okta, Veracode, SonarQube |
+| **Security & quality** | OAuth 2.0 concepts, Okta, Veracode, SonarQube |
 | **Frontend** | JavaScript, React, HTML, CSS |
 | **Workflow** | Git, Bitbucket, Jira, ServiceNow |
 
