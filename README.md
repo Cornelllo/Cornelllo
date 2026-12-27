@@ -54,6 +54,7 @@ Built with TypeScript, Vite and Leaflet, with unit and browser tests, and hosted
 - ✅ Fixed a crash that stopped the full game build on new setups ([#6882](https://github.com/opensro-dev/opensro/pull/6882), merged)
 - ✅ Wrote the guide to building and running the game on Linux, covering Arch, Ubuntu and Fedora ([#6891](https://github.com/opensro-dev/opensro/pull/6891), merged)
 - ✅ Rewrote the architecture guide for newcomers and corrected the setup and asset docs around it ([#6911](https://github.com/opensro-dev/opensro/pull/6911), merged)
+- ✅ Fixed a server bug that ended players' sessions when a transport was killed near them and its rider was out of sight ([#6982](https://github.com/opensro-dev/opensro/pull/6982), merged)
 
 ## What's next
 
