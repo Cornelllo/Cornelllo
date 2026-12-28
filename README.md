@@ -56,6 +56,7 @@ Built with TypeScript, Vite and Leaflet, with unit and browser tests, and hosted
 - ✅ Rewrote the architecture guide for newcomers and corrected the setup and asset docs around it ([#6911](https://github.com/opensro-dev/opensro/pull/6911), merged)
 - ✅ Fixed a server bug that ended players' sessions when a transport was killed near them and its rider was out of sight ([#6982](https://github.com/opensro-dev/opensro/pull/6982), merged)
 - ✅ Fixed a data race in the game server when several players enter the world at the same moment ([#7064](https://github.com/opensro-dev/opensro/pull/7064), merged)
+- ✅ Cut the time the game server needs per update by 17% with 250 bots online, by removing wasted work for monsters, saves, pets and loot ([#7083](https://github.com/opensro-dev/opensro/pull/7083), [#7084](https://github.com/opensro-dev/opensro/pull/7084), [#7085](https://github.com/opensro-dev/opensro/pull/7085), [#7086](https://github.com/opensro-dev/opensro/pull/7086), merged)
 
 ## What's next
 
