@@ -58,6 +58,7 @@ Built with TypeScript, Vite and Leaflet, with unit and browser tests, and hosted
 - ✅ Fixed a data race in the game server when several players enter the world at the same moment ([#7064](https://github.com/opensro-dev/opensro/pull/7064), merged)
 - ✅ Cut the time the game server needs per update by 17% with 250 bots online, by removing wasted work for monsters, saves, pets and loot ([#7083](https://github.com/opensro-dev/opensro/pull/7083), [#7084](https://github.com/opensro-dev/opensro/pull/7084), [#7085](https://github.com/opensro-dev/opensro/pull/7085), [#7086](https://github.com/opensro-dev/opensro/pull/7086), merged)
 - ✅ Stopped 166 test files from running again for no reason when the game's build folder moves, cutting that check from 105 seconds to 1 ([#7150](https://github.com/opensro-dev/opensro/pull/7150), merged)
+- ✅ Added a report of how much of the game each kind of device downloads, and a tool that measures it in a real browser ([#7157](https://github.com/opensro-dev/opensro/pull/7157), merged)
 
 ## What's next
 
