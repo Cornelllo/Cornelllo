@@ -1,10 +1,10 @@
 # Hi, I'm Paul 👋
 
-**Senior Backend Developer | IT Specialist** from the Philippines 🇵🇭
+**Senior Backend Developer | IT Specialist** from the Philippines
 
 I've worked on enterprise backends since 2019, mainly with Java, Spring Boot and microservices. Outside of work, I build things you can watch move: live maps, visual simulations and games.
 
-🚀 **See it live:** [cornello.dev](https://cornello.dev), a small space base in your browser
+**See it live:** [cornello.dev](https://cornello.dev), a small space base in your browser
 
 ## What I've done
 
