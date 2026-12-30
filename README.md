@@ -1,4 +1,4 @@
-# Hi, I'm Paul 👋
+# Hi, I'm Paul
 
 **Senior Backend Developer | IT Specialist** from the Philippines
 
