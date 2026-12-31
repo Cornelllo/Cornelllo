@@ -62,6 +62,7 @@ Built with TypeScript, Vite and Leaflet, with unit and browser tests, and hosted
 - ✅ Taught the game to read map files that store their ground heights only once, the first step to a smaller download ([#7160](https://github.com/opensro-dev/opensro/pull/7160), merged)
 - ✅ Repaired the test that checks the whole map-building process, which failed on every computer with the game files ([#7162](https://github.com/opensro-dev/opensro/pull/7162), merged)
 - ✅ Made the computer-run trade caravans visit the stops on their way that they used to skip, by giving them roads they can walk ([#7151](https://github.com/opensro-dev/opensro/pull/7151), merged)
+- ✅ Made the Quests window open again on servers built from the original game client alone, where the Q key did nothing ([#7188](https://github.com/opensro-dev/opensro/pull/7188), merged)
 
 ## What's next
 
