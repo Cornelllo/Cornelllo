@@ -64,6 +64,7 @@ Built with TypeScript, Vite and Leaflet, with unit and browser tests, and hosted
 - ✅ Made the computer-run trade caravans visit the stops on their way that they used to skip, by giving them roads they can walk ([#7151](https://github.com/opensro-dev/opensro/pull/7151), merged)
 - ✅ Made the Quests window open again on servers built from the original game client alone, where the Q key did nothing ([#7188](https://github.com/opensro-dev/opensro/pull/7188), merged)
 - ✅ Stopped the game server from waiting for every player's save data ten times a second when none of their timed items had run out ([#7280](https://github.com/opensro-dev/opensro/pull/7280), merged)
+- ✅ Made sure a timed item still ends on time when a player uses it just as their last one runs out ([#7281](https://github.com/opensro-dev/opensro/pull/7281), merged)
 
 ## What's next
 
